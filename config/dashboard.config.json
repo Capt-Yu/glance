@@ -75,36 +75,36 @@
       "timezone": "Asia/Beijing"
     },
     {
-      "id": "los-angeles",
-      "name": "Los Angeles",
-      "region": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "timezone": "America/Los_Angeles"
-    },
-    {
-      "id": "new-york",
-      "name": "New York",
-      "region": "NY",
-      "lat": 40.7128,
-      "lon": -74.006,
-      "timezone": "America/New_York"
-    },
-    {
-      "id": "shanghai",
-      "name": "Shanghai",
+      "id": "Linkou",
+      "name": "Linkou",
       "region": "CN",
-      "lat": 31.2304,
-      "lon": 121.4737,
-      "timezone": "Asia/Shanghai"
+      "lat": 45.1710,
+      "lon": 130.1550,
+      "timezone": "Asia/Beijing"
     },
     {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "region": "JP",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "timezone": "Asia/Tokyo"
+      "id": "Moscow",
+      "name": "Moscow",
+      "region": "Russia",
+      "lat": 55.5840,
+      "lon": 37.2480,
+      "timezone": "Russia/Moscow"
+    },
+    {
+      "id": "Lisbon",
+      "name": "Lisbon",
+      "region": "Portugal",
+      "lat": 38.46504,
+      "lon": -009.0810,
+      "timezone": "Europe/Portugal"
+    },
+    {
+      "id": "Oslo",
+      "name": "Oslo",
+      "region": "Norway",
+      "lat": 60.1220,
+      "lon": 011.0500,
+      "timezone": "Europe/Norway
     },
     {
       "id": "london",
@@ -115,20 +115,20 @@
       "timezone": "Europe/London"
     },
     {
-      "id": "singapore",
-      "name": "Singapore",
-      "region": "SG",
-      "lat": 1.3521,
-      "lon": 103.8198,
-      "timezone": "Asia/Singapore"
+      "id": "Vancouver",
+      "name": "Vancouver",
+      "region": "Canada",
+      "lat": 49.1170,
+      "lon": -123.1100,
+      "timezone": "Canada/Vancouver"
     },
     {
-      "id": "sydney",
-      "name": "Sydney",
+      "id": "Melbourne",
+      "name": "melbourne",
       "region": "AU",
-      "lat": -33.8688,
-      "lon": 151.2093,
-      "timezone": "Australia/Sydney"
+      "lat": -37.4040,
+      "lon": 144.5060,
+      "timezone": "Australia/Melbourne"
     }
   ],
   "stocks": {
