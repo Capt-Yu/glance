@@ -95,7 +95,7 @@
       "name": "Lisbon",
       "region": "Portugal",
       "lat": 38.46504,
-      "lon": -009.0810,
+      "lon": -9.0810,
       "timezone": "Europe/Portugal"
     },
     {
@@ -103,8 +103,8 @@
       "name": "Oslo",
       "region": "Norway",
       "lat": 60.1220,
-      "lon": 011.0500,
-      "timezone": "Europe/Norway
+      "lon": 11.0500,
+      "timezone": "Europe/Norway"
     },
     {
       "id": "london",
